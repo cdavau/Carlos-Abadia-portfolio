@@ -3,7 +3,7 @@ Desarrollador y gestor de software - proyectos, tecnologías y experiencia.
 
 ## Proyectos
 
-### 📡 Sismógrafo IoT
+### Sismógrafo IoT
 Sistema de monitoreo sísmico con alertas en tiempo real: un ESP32 con acelerómetro mide vibraciones, las clasifica por severidad y envía los datos por MQTT a una Raspberry Pi, que los almacena en PostgreSQL y los visualiza en un dashboard web.
 
 **Mi aporte:** desarrollo completo del dashboard web — frontend (sismograma en vivo, historial, controles remotos) y backend (API REST con autenticación JWT, consultas a PostgreSQL y envío de comandos por MQTT).
